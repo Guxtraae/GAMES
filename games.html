@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogos</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(90deg,#0b1f1a,#0e2a24);
+    color:white;
+}
+
+.container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    gap:60px;
+}
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.bar{
+    width:6px;
+    height:80px;
+    background:#2ecc71;
+    border-radius:5px;
+}
+
+.left h1{
+    font-size:60px;
+    margin:0;
+}
+
+.games{
+    display:grid;
+    grid-template-columns:repeat(2,200px);
+    gap:30px;
+}
+
+.game{
+    width:200px;
+    height:200px;
+    border-radius:20px;
+    background:#1e3a34;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.game:hover{
+    transform:scale(1.08);
+    background:#2ecc71;
+    color:black;
+}
+
+.big{
+    grid-row:span 2;
+    height:430px;
+    font-size:28px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+<div class="bar"></div>
+<h1>Jogos</h1>
+</div>
+
+<div class="games">
+
+<div class="game big" onclick="window.location.href='https://www.mediafire.com/file/9nusinnhr9ubfq4/BeamNG.drive.7z/file'">
+BeamNG Drive
+</div>
+
+<div class="game" onclick="window.location.href='https://gofile.io/d/8L7Anp'">
+FIFA 18
+</div>
+
+<div class="game" onclick="window.location.href='https://www.mediafire.com/file/o35u174ckrpzlhf/PES2013_NARRA%25C3%2587AO_E_COMENTARIOS_PT-BR.rar/file'">
+PES 2013
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
